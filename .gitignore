@@ -1,0 +1,6 @@
+public/config.js
+.vercel
+.env*
+.DS_Store
+intro/frames/
+__pycache__/
